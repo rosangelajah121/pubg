@@ -1,0 +1,2 @@
+# pubg
+fais tudo
